@@ -24,10 +24,10 @@
    CONFIGURAZIONE — modifica SOLO questo blocco ad ogni release
    ============================================================ */
 const CONFIG = {
-  version:     "1.1",                               // versione mostrata nella pagina
-  releaseDate: "2026-11-18",                                // es. "2026-12-01" (vuoto = "in arrivo")
+  version:     "1.6",                               // versione mostrata nella pagina
+  releaseDate: "2026-12-06",                                // es. "2026-12-01" (vuoto = "in arrivo")
   patchFile:   "patch/HNK2-Perfect-Edition.ips",    // percorso del file .ips nel sito
-  outputName:  "HNK2 - Perfect Edition v1.1.bin",        // nome della ROM che l'utente scarica
+  outputName:  "HNK2 - Perfect Edition v1.6.bin",        // nome della ROM che l'utente scarica
 
   // ROM originale richiesta (Hokuto no Ken - Shin Seikimatsu Kyuuseishu Densetsu (Japan))
   baseName:    "Hokuto no Ken - Shin Seikimatsu Kyuuseishu Densetsu (Japan).bin",
@@ -37,10 +37,10 @@ const CONFIG = {
   baseSHA1:    "7d489e1087a0816e2091261f6550f42a61474915",
 
   // CRC32 della ROM patchata (facoltativo: lascia "" per non controllarlo)
-  resultCRC32: "17074458",
+  resultCRC32: "B4D28A49",
 
-  ipsName:     "HNK2 - Perfect Edition v1.1.ips",  // nome con cui si scarica il file .ips
-  newUntil:    "2026-12-18",   // fino a questa data la home mostra "NEW! VERSION …" (vuoto = sempre)
+  ipsName:     "HNK2 - Perfect Edition v1.6.ips",  // nome con cui si scarica il file .ips
+  newUntil:    "2027-01-06",   // fino a questa data la home mostra "NEW! VERSION …" (vuoto = sempre)
 
   // Donazioni (lascia "" per nascondere un pulsante)
   paypal:      "https://paypal.me/metodicoMET",
@@ -450,17 +450,15 @@ const K={
 const T = {
 it:{
   nav_donate:"DONA",
-  new_badge:"NEW! VERSIONE 1.1",new_sub:"Colpi più precisi, più vite, fix EverDrive e un <a href=\"#secret\">codice segreto</a> · riapplica la patch",
-  news_title:"NOVITÀ DELLA VERSIONE 1.1",
-  news:["<b>Colpi a raffica sistemati:</b> premendo i tasti di continuo alcuni colpi andavano a vuoto, perché il nemico restava segnato come “già colpito”. Ora ogni pugno e ogni calcio va a segno.",
-    "<b>Più vite:</b> in 1 giocatore Kenshiro ha 7 vite; in 2 giocatori P1 e P2 ne hanno 5 a testa.",
-    "<b>Nemici più furbi</b> in modalità 2 giocatori.",
-    "<b>Nuovo <a href=\"#secret\">codice segreto</a>:</b> vite infinite per 1 o 2 giocatori.",
-    "Corretti alcuni filmati dei boss.",
-    "Altre piccole correzioni."],
-  news_ed:["Intestazione “SEGA SSF”: l'EverDrive sceglie da solo la modalità giusta.",
-    "I banchi di memoria SSF vengono sistemati all'avvio: niente più doppio reset."],
-  news_warn:"⚠ Hai già la 1.0? Riapplica la patch alla <b>ROM giapponese originale</b>, non alla ROM già patchata. Il patcher qui sotto crea direttamente “HNK2 - Perfect Edition v1.1”.",
+  new_badge:"NEW! VERSIONE 1.6",new_sub:"Nomi dei boss sulla barra, menu START della mappa per P1 e P2, fix EverDrive · il <a href=\"#secret\">codice segreto</a> c'è sempre · riapplica la patch",
+  news_title:"NOVITÀ DELLA VERSIONE 1.6",
+  news:["<b>Nomi dei boss:</b> boss e mini-boss ora hanno il loro nome sulla barra della vita.",
+    "<b>Menu START della mappa aggiornato</b>, sia per P1 sia per P2.",
+    "<b>Bracciali di Kenshiro corretti:</b> ora sono due diversi, come nel gioco originale.",
+    "Correzione di bug minori.",
+    "<b>Il <a href=\"#secret\">codice segreto</a> c'è sempre:</b> vite infinite per 1 o 2 giocatori."],
+  news_ed:["Risolti alcuni problemi sulle EverDrive."],
+  news_warn:"⚠ Hai già una versione precedente? Riapplica la patch alla <b>ROM giapponese originale</b>, non alla ROM già patchata. Il patcher qui sotto crea direttamente “HNK2 - Perfect Edition v1.6”.",
   sec_title:"CODICE SEGRETO: VITE INFINITE",
   sec_how:"Dal menu principale premi START per arrivare alla schermata STORIA. Lì tieni premuti <span class=\"kt a\">A</span> + <span class=\"kt b\">B</span> + <span class=\"kt c\">C</span> per 5 secondi, finché senti il suono di conferma.",
   sec_1p:"<b>1 giocatore:</b> vite infinite per P1.",sec_2p:"<b>2 giocatori:</b> vite infinite per P1 e P2.",
@@ -531,17 +529,15 @@ it:{
 },
 en:{
   nav_donate:"DONATE",
-  new_badge:"NEW! VERSION 1.1 OUT",new_sub:"Sharper hits, more lives, EverDrive fixes and a <a href=\"#secret\">secret code</a> · re-patch your ROM",
-  news_title:"WHAT'S NEW IN VERSION 1.1",
-  news:["<b>Rapid hits fixed:</b> when mashing the buttons some hits went through the enemy, because it stayed marked as “already hit”. Now every punch and every kick connects.",
-    "<b>More lives:</b> in 1-player mode Kenshiro has 7 lives; in 2-player mode P1 and P2 have 5 each.",
-    "<b>Smarter enemies</b> in 2-player mode.",
-    "<b>New <a href=\"#secret\">secret code</a>:</b> infinite lives for 1 or 2 players.",
-    "Fixed some boss cutscenes.",
-    "Other minor fixes."],
-  news_ed:["“SEGA SSF” header: the EverDrive now picks the right mode by itself.",
-    "SSF memory banks are set up at boot: no more double reset."],
-  news_warn:"⚠ Already have 1.0? Apply the patch again to your <b>original Japanese ROM</b>, not to the already patched one. The patcher below creates “HNK2 - Perfect Edition v1.1” directly.",
+  new_badge:"NEW! VERSION 1.6 OUT",new_sub:"Boss names on the life bar, new map START menu for P1 and P2, EverDrive fixes · the <a href=\"#secret\">secret code</a> is still there · re-patch your ROM",
+  news_title:"WHAT'S NEW IN VERSION 1.6",
+  news:["<b>Boss names:</b> bosses and mini-bosses now show their name on the life bar.",
+    "<b>Updated map START menu</b>, for both P1 and P2.",
+    "<b>Kenshiro's bracers fixed:</b> he now wears two different ones, just like in the original game.",
+    "Minor bug fixes.",
+    "<b>The <a href=\"#secret\">secret code</a> is still there:</b> infinite lives for 1 or 2 players."],
+  news_ed:["Fixed some issues on EverDrive flashcarts."],
+  news_warn:"⚠ Already have an older version? Apply the patch again to your <b>original Japanese ROM</b>, not to the already patched one. The patcher below creates “HNK2 - Perfect Edition v1.6” directly.",
   sec_title:"SECRET CODE: INFINITE LIVES",
   sec_how:"From the main menu press START to reach the STORY screen. There, hold <span class=\"kt a\">A</span> + <span class=\"kt b\">B</span> + <span class=\"kt c\">C</span> for 5 seconds until you hear the confirmation sound.",
   sec_1p:"<b>1 player:</b> infinite lives for P1.",sec_2p:"<b>2 players:</b> infinite lives for P1 and P2.",
@@ -612,17 +608,15 @@ en:{
 },
 ja:{
   nav_donate:"寄付",
-  new_badge:"NEW! バージョン1.1",new_sub:"攻撃判定の改善・残機アップ・EverDrive対応・<a href=\"#secret\">隠しコマンド</a> · パッチを当て直してください",
-  news_title:"バージョン1.1の更新内容",
-  news:["<b>連打時の攻撃を修正：</b>ボタンを連打すると、敵が「ヒット済み」のままになり攻撃がすり抜けることがありました。今はパンチもキックも一発ずつ当たります。",
-    "<b>残機アップ：</b>1人プレイではケンシロウの残機が7、2人プレイではP1・P2それぞれ5になりました。",
-    "2人プレイ時の<b>敵AIを強化</b>。",
-    "<b>新しい<a href=\"#secret\">隠しコマンド</a>：</b>1人・2人プレイで残機無限。",
-    "一部のボスのムービーを修正。",
-    "その他の細かい修正。"],
-  news_ed:["ヘッダーを「SEGA SSF」に変更：EverDriveが自動で正しいモードを選びます。",
-    "起動時にSSFのメモリバンクを初期化：二重リセットが不要になりました。"],
-  news_warn:"⚠ 1.0をお持ちの方へ：パッチは必ず<b>オリジナルの日本版ROM</b>に当て直してください（パッチ済みROMには当てないでください）。下のパッチャーで「HNK2 - Perfect Edition v1.1」が直接作成されます。",
+  new_badge:"NEW! バージョン1.6",new_sub:"ボスの名前表示・マップのSTARTメニュー（P1/P2）・EverDrive対応 · <a href=\"#secret\">隠しコマンド</a>も健在 · パッチを当て直してください",
+  news_title:"バージョン1.6の更新内容",
+  news:["<b>ボスの名前：</b>ボスと中ボスの体力ゲージに名前が表示されるようになりました。",
+    "<b>マップのSTARTメニューを更新</b>（P1・P2とも）。",
+    "<b>ケンシロウの腕輪を修正：</b>オリジナル版と同じく、左右で違う腕輪になりました。",
+    "細かいバグを修正。",
+    "<b><a href=\"#secret\">隠しコマンド</a>も健在：</b>1人・2人プレイで残機無限。"],
+  news_ed:["EverDriveでのいくつかの不具合を修正。"],
+  news_warn:"⚠ 以前のバージョンをお持ちの方へ：パッチは必ず<b>オリジナルの日本版ROM</b>に当て直してください（パッチ済みROMには当てないでください）。下のパッチャーで「HNK2 - Perfect Edition v1.6」が直接作成されます。",
   sec_title:"隠しコマンド：残機無限",
   sec_how:"メインメニューでSTARTを押し、STORY画面へ。そこで<span class=\"kt a\">A</span> + <span class=\"kt b\">B</span> + <span class=\"kt c\">C</span>を5秒間押し続け、確認音が鳴れば成功です。",
   sec_1p:"<b>1人プレイ：</b>P1の残機が無限に。",sec_2p:"<b>2人プレイ：</b>P1とP2の残機が無限に。",
