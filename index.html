@@ -271,6 +271,8 @@ html[lang=ja] nav .links a{font-size:12px}
 .secret h3{font:12px/1.6 "Press Start 2P","DotGothic16",monospace;color:var(--red2);margin:0 0 10px}
 .secret p{margin:0 0 10px;color:var(--muted)}.secret ul{margin:0;padding-left:22px}
 .secret.noimg{grid-template-columns:1fr}.secret.noimg .shot{display:none}
+.edpath{display:inline-block;margin:2px 0 10px;padding:6px 12px;background:#000;color:#ffd23f;font:bold 22px/1.2 VT323,"DotGothic16",monospace;box-shadow:0 0 0 3px var(--red2)}
+#everdrive{margin-top:22px}
 @media(max-width:700px){.secret{grid-template-columns:1fr}}
 html[lang=ja] .news h3,html[lang=ja] .news h4,html[lang=ja] .secret h3,html[lang=ja] .newver,html[lang=ja] .navdon{font-family:"Press Start 2P","DotGothic16",monospace}
 @media (prefers-reduced-motion:reduce){.blink{animation:none}}
@@ -341,6 +343,10 @@ html[lang=ja] .news h3,html[lang=ja] .news h4,html[lang=ja] .secret h3,html[lang
     <div class="pbox red secret" id="secret">
       <div class="shot"><img class="pix" id="story-img" src="img/story-en.png" alt="STORY" width="640" height="448" onerror="this.closest('.secret').classList.add('noimg')"></div>
       <div><h3 data-i18n="sec_title"></h3><p data-i18n="sec_how"></p><ul><li data-i18n="sec_1p"></li><li data-i18n="sec_2p"></li></ul></div>
+    </div>
+    <div class="pbox red secret noimg" id="everdrive">
+      <div class="shot"></div>
+      <div><h3 data-i18n="ed_title"></h3><p data-i18n="ed_how"></p><div class="edpath" data-i18n="ed_path"></div><p data-i18n="ed_note"></p></div>
     </div>
   </div>
 </section>
@@ -457,8 +463,10 @@ it:{
     "<b>Bracciali di Kenshiro corretti:</b> ora sono due diversi, come nel gioco originale.",
     "Correzione di bug minori.",
     "<b>Il <a href=\"#secret\">codice segreto</a> c'è sempre:</b> vite infinite per 1 o 2 giocatori."],
-  news_ed:["Risolti alcuni problemi sulle EverDrive."],
+  news_ed:["<b>Utenti EverDrive:</b> avvia il gioco con <b>Rom Config → Save Type → Off</b>, altrimenti lo schermo resta nero. <a href=\"#everdrive\">Dettagli</a>",
+    "Risolti alcuni problemi sulle EverDrive."],
   news_warn:"⚠ Hai già una versione precedente? Riapplica la patch alla <b>ROM giapponese originale</b>, non alla ROM già patchata. Il patcher qui sotto crea direttamente “HNK2 - Perfect Edition v1.6”.",
+  ed_title:"UTENTI EVERDRIVE: SALVATAGGIO SPENTO",ed_how:"Il gioco non usa la save RAM, ma l'EverDrive può attivarla da sola e allora lo schermo resta nero. Prima di giocare, nel menu dell'EverDrive seleziona il gioco e avvialo con:",ed_path:"Rom Config → Save Type → Off",ed_note:"Basta farlo una volta per file. Emulatori e cartucce normali non hanno bisogno di nessuna impostazione.",
   sec_title:"CODICE SEGRETO: VITE INFINITE",
   sec_how:"Dal menu principale premi START per arrivare alla schermata STORIA. Lì tieni premuti <span class=\"kt a\">A</span> + <span class=\"kt b\">B</span> + <span class=\"kt c\">C</span> per 5 secondi, finché senti il suono di conferma.",
   sec_1p:"<b>1 giocatore:</b> vite infinite per P1.",sec_2p:"<b>2 giocatori:</b> vite infinite per P1 e P2.",
@@ -536,8 +544,10 @@ en:{
     "<b>Kenshiro's bracers fixed:</b> he now wears two different ones, just like in the original game.",
     "Minor bug fixes.",
     "<b>The <a href=\"#secret\">secret code</a> is still there:</b> infinite lives for 1 or 2 players."],
-  news_ed:["Fixed some issues on EverDrive flashcarts."],
+  news_ed:["<b>EverDrive users:</b> boot the game with <b>Rom Config → Save Type → Off</b>, otherwise you get a black screen. <a href=\"#everdrive\">Details</a>",
+    "Fixed some issues on EverDrive flashcarts."],
   news_warn:"⚠ Already have an older version? Apply the patch again to your <b>original Japanese ROM</b>, not to the already patched one. The patcher below creates “HNK2 - Perfect Edition v1.6” directly.",
+  ed_title:"EVERDRIVE USERS: TURN SAVE OFF",ed_how:"The game doesn't use save RAM, but the EverDrive may turn it on by itself and then you only get a black screen. Before playing, select the game in the EverDrive menu and boot it with:",ed_path:"Rom Config → Save Type → Off",ed_note:"You only need to do it once per game file. Emulators and plain cartridges need no setting.",
   sec_title:"SECRET CODE: INFINITE LIVES",
   sec_how:"From the main menu press START to reach the STORY screen. There, hold <span class=\"kt a\">A</span> + <span class=\"kt b\">B</span> + <span class=\"kt c\">C</span> for 5 seconds until you hear the confirmation sound.",
   sec_1p:"<b>1 player:</b> infinite lives for P1.",sec_2p:"<b>2 players:</b> infinite lives for P1 and P2.",
@@ -615,8 +625,10 @@ ja:{
     "<b>ケンシロウの腕輪を修正：</b>オリジナル版と同じく、左右で違う腕輪になりました。",
     "細かいバグを修正。",
     "<b><a href=\"#secret\">隠しコマンド</a>も健在：</b>1人・2人プレイで残機無限。"],
-  news_ed:["EverDriveでのいくつかの不具合を修正。"],
+  news_ed:["<b>EverDriveをお使いの方へ：</b><b>Rom Config → Save Type → Off</b>で起動してください。そうしないと画面が真っ黒になります。<a href=\"#everdrive\">詳しくはこちら</a>",
+    "EverDriveでのいくつかの不具合を修正。"],
   news_warn:"⚠ 以前のバージョンをお持ちの方へ：パッチは必ず<b>オリジナルの日本版ROM</b>に当て直してください（パッチ済みROMには当てないでください）。下のパッチャーで「HNK2 - Perfect Edition v1.6」が直接作成されます。",
+  ed_title:"EVERDRIVEをお使いの方へ：セーブをOFFに",ed_how:"このゲームはセーブRAMを使いませんが、EverDriveが自動でONにすることがあり、その場合は画面が真っ黒になります。遊ぶ前に、EverDriveのメニューでゲームを選び、次の設定で起動してください：",ed_path:"Rom Config → Save Type → Off",ed_note:"設定はゲームファイルごとに1回だけでOKです。エミュレーターや通常のカートリッジでは設定は不要です。",
   sec_title:"隠しコマンド：残機無限",
   sec_how:"メインメニューでSTARTを押し、STORY画面へ。そこで<span class=\"kt a\">A</span> + <span class=\"kt b\">B</span> + <span class=\"kt c\">C</span>を5秒間押し続け、確認音が鳴れば成功です。",
   sec_1p:"<b>1人プレイ：</b>P1の残機が無限に。",sec_2p:"<b>2人プレイ：</b>P1とP2の残機が無限に。",

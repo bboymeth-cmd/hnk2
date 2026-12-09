@@ -13,9 +13,14 @@ ROM hack by **Metodico**.
 - Kenshiro's bracers fixed: two different ones, just like in the original game
 - Minor bug fixes
 - EverDrive: fixed some issues on EverDrive flashcarts
+- **EverDrive users:** boot the game with **Rom Config → Save Type → Off**, otherwise you get a black screen
 - Secret code still there: on the STORY screen hold A+B+C for 5 seconds → infinite lives
 
 Already have an older version? Re-apply the patch to the **original Japanese ROM**.
+
+## EverDrive users
+The game doesn't use save RAM, but the EverDrive may turn it on by itself and then you only get a black screen.
+Select the game in the EverDrive menu and boot it with **Rom Config → Save Type → Off** (once per game file). Emulators and plain cartridges need no setting.
 
 ## Features
 - 2.5D movement: walk into the depth of every street
